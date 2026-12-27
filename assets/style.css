@@ -54,9 +54,15 @@ figure text { fill: var(--ink); font-size: 13px; }
 figure .t-note { fill: var(--muted); font-size: 12px; }
 figure .t-strong { font-weight: 700; }
 figure .axis { stroke: var(--muted); fill: none; }
+figure .rule { stroke: var(--rule); }
 figure .limit { stroke: var(--muted); stroke-dasharray: 4 4; }
 figure .bar { fill: var(--quiet); }
 figure .bar-now { fill: var(--accent); }
+figure .bar-mid { fill: var(--wash); stroke: var(--accent); }
+figure .boy circle, figure .boy .pack { fill: var(--muted); }
+figure .boy path { stroke: var(--muted); stroke-width: 3; stroke-linecap: round; fill: none; }
+figure .her circle, figure .her .pack { fill: var(--accent); }
+figure .her path { stroke: var(--accent); stroke-width: 3; stroke-linecap: round; fill: none; }
 figure .curve { stroke: var(--accent); stroke-width: 2; fill: none; }
 figure .dot { fill: var(--accent); }
 figure .box { fill: none; stroke: var(--muted); }
@@ -70,6 +76,10 @@ figcaption { margin-top: 0.9rem; font-size: 0.85rem; line-height: 1.45; text-ali
 .loops text { font-size: 15px; }
 .loops .t-note { font-size: 14px; }
 figure svg.narrow { display: none; }
+.pair { display: flex; gap: 1.5rem; }
+.pair svg { flex: 1; min-width: 0; }
+.facts text { font-size: 12px; }
+.facts .t-note { font-size: 11.5px; }
 
 /* Tables, ruled like booktabs */
 table { width: 100%; border-collapse: collapse; margin: 1.6rem 0; font-size: 0.85rem; line-height: 1.4; border-top: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); }
@@ -91,6 +101,10 @@ tbody tr + tr td { border-top: 1px solid var(--rule); }
   figure .t-note { font-size: 17px; }
   figure svg.full { display: none; }
   figure svg.narrow { display: block; max-width: 24rem; margin: 0 auto; }
+  .pair { flex-direction: column; }
+  .pair svg { max-width: 20rem; margin: 0 auto; }
+  .facts text { font-size: 12px; }
+  .facts .t-note { font-size: 11.5px; }
   .loops text { font-size: 16px; }
   .loops .t-note { font-size: 14px; }
   /* Each row becomes a small block, with the column name above each cell. */
